@@ -1,0 +1,11 @@
+group,cluster_id,size,cohesion,purity,bnmc_diversity,dominant_category,medoid_narrative
+highest cohesion,24,27,0.6466174,0.7037037037037037,3,BNMC-06,Fulani Herdsmen Attack
+highest cohesion,17,46,0.6117918,0.9130434782608695,3,BNMC-02,Kidnappers Kill Victim
+highest cohesion,21,21,0.60362566,1.0,1,BNMC-04,Soldiers vs IPOB/ESN
+highest cohesion,18,28,0.5717399,0.8571428571428571,3,BNMC-01,Terrorists vs Soldiers
+highest cohesion,15,63,0.5521861,0.2222222222222222,10,BNMC-12,Vigilante vs Gunmen
+highest cohesion,1,67,0.5375944,0.8805970149253731,4,BNMC-05,Cultists Kill 
+largest,6,180,0.3187749,0.8722222222222222,3,BNMC-08,Man vs Wife
+largest,8,153,0.287334,0.6797385620915033,6,BNMC-12,Two Killed
+largest,2,125,0.24154983,0.736,7,BNMC-09,Auto Crash/Explosion
+largest,7,124,0.40168655,0.3467741935483871,7,BNMC-12,Hunters vs Herdsmen

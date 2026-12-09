@@ -1,0 +1,4 @@
+algorithm,n_clusters,macro_purity,macro_entropy,mean_diversity,max_diversity,max_div_cluster,max_div_cluster_size
+HDBSCAN,246,0.9094896634530781,0.18540714355260188,1.3455284552845528,4,115,7
+Agglomerative,100,0.7443666517384091,0.6317260491062229,2.99,9,6,53
+Graph Community,30,0.660440224643085,0.911936587582499,5.1,10,15,63

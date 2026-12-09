@@ -1,0 +1,58 @@
+HDBSCAN: 246 clusters loaded from per_cluster_hdbscan.csv
+Agglomerative: 100 clusters loaded from per_cluster_agglomerative.csv
+Graph Community: 30 clusters loaded from per_cluster_graph_community.csv
+
+======================================================================
+1. SIZE-COHESION CORRELATION (within algorithm)
+======================================================================
+HDBSCAN            rho=-0.167, p=0.008668  (significant, n=246)
+Agglomerative      rho=-0.143, p=0.1553  (not significant, n=100)
+Graph Community    rho=-0.494, p=0.005523  (significant, n=30)
+
+======================================================================
+2. KRUSKAL-WALLIS OMNIBUS TEST ON COHESION
+======================================================================
+H=201.566, p=1.7e-44
+Significant result means the three algorithms' cohesion distributions are not drawn from the same underlying distribution.
+
+======================================================================
+3. PAIRWISE MANN-WHITNEY U TESTS (Bonferroni-corrected, alpha=0.0167)
+======================================================================
+HDBSCAN vs Agglomerative: U=22729.0, p=4.062e-35  [***]
+HDBSCAN vs Graph Community: U=7311.0, p=1.758e-18  [***]
+Agglomerative vs Graph Community: U=2299.0, p=1.023e-05  [***]
+
+======================================================================
+4. OLS REGRESSION: cohesion ~ log(cluster_size) + algorithm
+======================================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               cohesion   R-squared:                       0.588
+Model:                            OLS   Adj. R-squared:                  0.585
+Method:                 Least Squares   F-statistic:                     177.0
+Date:                Fri, 04 Dec 2026   Prob (F-statistic):           2.69e-71
+Time:                        16:20:24   Log-Likelihood:                 292.92
+No. Observations:                 376   AIC:                            -577.8
+Df Residuals:                     372   BIC:                            -562.1
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+=================================================================================================
+                                    coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------
+Intercept                         0.6530      0.055     11.904      0.000       0.545       0.761
+C(algorithm)[T.Agglomerative]     0.0589      0.028      2.117      0.035       0.004       0.114
+C(algorithm)[T.HDBSCAN]           0.2228      0.039      5.645      0.000       0.145       0.300
+log_size                         -0.0522      0.012     -4.193      0.000      -0.077      -0.028
+==============================================================================
+Omnibus:                       21.375   Durbin-Watson:                   1.474
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               23.492
+Skew:                          -0.603   Prob(JB):                     7.92e-06
+Kurtosis:                       3.208   Cond. No.                         31.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Interpretation:
+- log_size coefficient: effect of cluster size on cohesion, holding algorithm constant.
+- C(algorithm)[T.X] coefficients: cohesion advantage of algorithm X over the reference (Graph Community), holding cluster size constant. If these remain large and significant, the raw cohesion differences are not simply explained by cluster size.

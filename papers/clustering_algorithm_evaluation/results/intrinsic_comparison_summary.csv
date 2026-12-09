@@ -1,0 +1,4 @@
+algorithm,n_clusters,coverage,noise_rate,min_cluster_size,median_cluster_size,max_cluster_size,singleton_rate,macro_cohesion,micro_cohesion,macro_representative_similarity,silhouette_clustered_points_only
+HDBSCAN,246,0.5503614457831325,0.4496385542168675,3,4.0,22,0.0,0.8008017,0.7908546235118773,0.8418268,0.41454598
+Agglomerative,100,1.0,0.0,5,18.0,109,0.0,0.5625695,0.5543312453505505,0.6495015,0.15587123
+Graph Community,30,1.0,0.0,21,62.5,180,0.0,0.43941167,0.40697083357586916,0.5694346,0.09594088

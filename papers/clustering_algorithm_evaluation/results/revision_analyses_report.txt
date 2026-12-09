@@ -1,0 +1,101 @@
+======================================================================
+A. INCIDENT-WEIGHTED COVERAGE
+======================================================================
+incident records after identifier de-duplication: 7485; unmapped: 0
+HDBSCAN coverage — unique narratives: 0.550 | incident records: 0.710 | deaths: 0.660
+
+======================================================================
+B. BNMC SENSITIVITY (macro purity / entropy)
+======================================================================
+      algorithm                       scenario  narratives_kept  macro_purity  macro_entropy  mean_diversity
+        HDBSCAN                 all narratives             1142         0.909          0.185           1.346
+        HDBSCAN              excluding BNMC-12              812         0.939          0.122           1.223
+        HDBSCAN excluding Low-confidence codes              877         0.923          0.145           1.261
+  Agglomerative                 all narratives             2075         0.744          0.632           2.990
+  Agglomerative              excluding BNMC-12             1435         0.792          0.508           2.438
+  Agglomerative excluding Low-confidence codes             1600         0.750          0.594           2.727
+Graph Community                 all narratives             2075         0.660          0.912           5.100
+Graph Community              excluding BNMC-12             1435         0.686          0.828           4.267
+Graph Community excluding Low-confidence codes             1600         0.624          0.978           4.900
+
+======================================================================
+C. MATCHED-GRANULARITY COMPARISON
+======================================================================
+                                               config  n_clusters  coverage  macro_cohesion  silhouette  macro_purity  macro_entropy  mean_diversity  random_purity  purity_gain
+                                   HDBSCAN (selected)         246      0.55           0.801       0.415         0.909          0.185           1.346          0.452        0.457
+                             Agglomerative (selected)         100      1.00           0.563       0.156         0.744          0.632           2.990          0.348        0.397
+                           Graph Community (selected)          30      1.00           0.439       0.096         0.660          0.912           5.100          0.318        0.343
+                                   Agglomerative k=30          30      1.00           0.484       0.114         0.662          0.876           4.900          0.318        0.344
+                                         k-means k=30          30      1.00           0.478       0.165         0.681          0.939           5.833          0.316        0.365
+                                  Agglomerative k=100         100      1.00           0.563       0.156         0.744          0.632           2.990          0.348        0.397
+                                        k-means k=100         100      1.00           0.566       0.163         0.743          0.629           2.920          0.347        0.396
+                                  Agglomerative k=246         246      1.00           0.642       0.204         0.800          0.427           1.943          0.407        0.393
+                                        k-means k=246         246      1.00           0.633       0.176         0.809          0.424           1.976          0.412        0.397
+  Louvain k=5, resolution=8 (99 communities, Q=0.765)          99      1.00           0.540       0.119         0.745          0.645           3.051          0.344        0.401
+Louvain k=5, resolution=50 (281 communities, Q=0.604)         281      1.00           0.646       0.166         0.808          0.419           1.897          0.404        0.404
+
+======================================================================
+D. LOUVAIN SEED STABILITY (k=5, resolution 1.0)
+======================================================================
+        seed  n_communities  modularity  macro_purity  macro_entropy  ARI_vs_seed42
+mean  14.500         28.067       0.815         0.645          0.951          0.697
+std    8.803          1.484       0.002         0.012          0.022          0.044
+min    0.000         26.000       0.811         0.622          0.898          0.601
+max   29.000         31.000       0.818         0.670          0.994          0.785
+
+======================================================================
+E. EXTENDED HDBSCAN GRID
+======================================================================
+ min_cluster_size  min_samples  epsilon  n_clusters  noise_rate  relative_validity
+                2            1      0.0         484       0.345              0.155
+                2            1      0.3         478       0.341              0.149
+                2            1      0.4         470       0.335              0.151
+                2            1      0.5         443       0.326              0.142
+                2            1      0.6         361       0.295              0.103
+                2            1      0.8          86       0.129              0.021
+                2            2      0.0         212       0.564              0.076
+                2            2      0.3         212       0.564              0.076
+                2            2      0.4         210       0.563              0.078
+                2            2      0.5         205       0.560              0.077
+                2            2      0.6         171       0.520              0.057
+                2            2      0.8          32       0.245              0.014
+                3            1      0.0         246       0.450              0.086
+                3            1      0.3         246       0.450              0.086
+                3            1      0.4         245       0.450              0.087
+                3            1      0.5         239       0.445              0.085
+                3            1      0.6         200       0.410              0.062
+                3            1      0.8          40       0.170              0.011
+                3            2      0.0         167       0.581              0.065
+                3            2      0.3         167       0.581              0.065
+                3            2      0.4         165       0.581              0.066
+                3            2      0.5         163       0.579              0.067
+                3            2      0.6         137       0.546              0.049
+                3            2      0.8          26       0.250              0.014
+                5            1      0.0          94       0.571              0.048
+                5            1      0.3          94       0.571              0.048
+                5            1      0.4          94       0.571              0.048
+                5            1      0.5          94       0.571              0.048
+                5            1      0.6          76       0.540              0.035
+                5            1      0.8          10       0.217              0.003
+                5            2      0.0          71       0.640              0.059
+                5            2      0.3          71       0.640              0.059
+                5            2      0.4          71       0.640              0.059
+                5            2      0.5          71       0.640              0.059
+                5            2      0.6          57       0.608              0.044
+                5            2      0.8           9       0.274              0.004
+
+======================================================================
+F. SIZE-MATCHED RANDOM COHESION BASELINE
+======================================================================
+      algorithm  observed_macro_cohesion  random_baseline  gain
+        HDBSCAN                    0.801            0.191 0.610
+  Agglomerative                    0.563            0.190 0.373
+Graph Community                    0.439            0.190 0.249
+
+======================================================================
+G. RUN TIME OF SELECTED CONFIGURATIONS (seconds, single run)
+======================================================================
+                              algorithm  seconds
+                                HDBSCAN     5.18
+                          Agglomerative     1.27
+Graph Community (graph build + Louvain)     1.53

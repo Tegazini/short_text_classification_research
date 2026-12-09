@@ -1,0 +1,82 @@
+Loaded 2075 narratives, embedding shape (2075, 384)
+
+======================================================================
+HDBSCAN TUNING (v2 — expanded grid)
+======================================================================
+Total configurations evaluated: 110
+
+Top 10 by relative_validity (unconstrained):
+ min_cluster_size  min_samples  epsilon  n_clusters  noise_rate  relative_validity
+                3            1     0.00         246    0.449639           0.086312
+                3            1     0.10         246    0.449639           0.086312
+                3            1     0.15         246    0.449639           0.086312
+                3            1     0.20         246    0.449639           0.086312
+                3            1     0.05         246    0.449639           0.086312
+                8            3     0.20          28    0.733976           0.065809
+                8            3     0.05          28    0.733976           0.065809
+                8            3     0.10          28    0.733976           0.065809
+                8            3     0.15          28    0.733976           0.065809
+                8            3     0.00          28    0.733976           0.065809
+
+First achievable noise ceiling: <= 0.50 (5 eligible configs)
+
+SELECTED: min_cluster_size=3, min_samples=1, epsilon=0.0, n_clusters=246, noise_rate=0.450, relative_validity=0.0863
+
+======================================================================
+AGGLOMERATIVE TUNING (v2 — widened range + elbow selection)
+======================================================================
+n_clusters=  10 -> silhouette=0.0342, min_cluster_size=79, singletons=0
+n_clusters=  20 -> silhouette=0.0565, min_cluster_size=26, singletons=0
+n_clusters=  30 -> silhouette=0.0694, min_cluster_size=26, singletons=0
+n_clusters=  50 -> silhouette=0.0793, min_cluster_size=16, singletons=0
+n_clusters=  75 -> silhouette=0.0889, min_cluster_size=6, singletons=0
+n_clusters= 100 -> silhouette=0.0961, min_cluster_size=5, singletons=0
+n_clusters= 150 -> silhouette=0.1080, min_cluster_size=4, singletons=0
+n_clusters= 200 -> silhouette=0.1172, min_cluster_size=2, singletons=0
+n_clusters= 250 -> silhouette=0.1287, min_cluster_size=2, singletons=0
+n_clusters= 300 -> silhouette=0.1366, min_cluster_size=1, singletons=1
+n_clusters= 350 -> silhouette=0.1450, min_cluster_size=1, singletons=2
+n_clusters= 400 -> silhouette=0.1542, min_cluster_size=1, singletons=7
+n_clusters= 450 -> silhouette=0.1650, min_cluster_size=1, singletons=17
+n_clusters= 500 -> silhouette=0.1715, min_cluster_size=1, singletons=33
+
+Elbow distances (higher = further from straight-line improvement):
+ n_clusters  silhouette  elbow_distance  n_singletons
+         10    0.034211        0.000000             0
+         20    0.056499        0.100403             0
+         30    0.069373        0.152300             0
+         50    0.079306        0.174615             0
+         75    0.088908        0.188008             0
+        100    0.096098        0.188978             0
+        150    0.108002        0.178155             0
+        200    0.117249        0.153645             0
+        250    0.128682        0.140395             0
+        300    0.136646        0.109274             1
+        350    0.144990        0.080111             2
+        400    0.154242        0.055622             7
+        450    0.164985        0.038821            17
+        500    0.171455        0.000000            33
+
+SELECTED (elbow point): n_clusters=100 (silhouette=0.0961, min_cluster_size=5, singletons=0)
+
+======================================================================
+GRAPH COMMUNITY DETECTION TUNING (Louvain) — unchanged from v1
+======================================================================
+k=  5 -> communities=  30, modularity=0.8170
+k=  8 -> communities=  22, modularity=0.7676
+k= 10 -> communities=  22, modularity=0.7523
+k= 15 -> communities=  17, modularity=0.7167
+k= 20 -> communities=  14, modularity=0.6863
+k= 25 -> communities=  14, modularity=0.6610
+k= 30 -> communities=  13, modularity=0.6418
+
+SELECTED: k=5 (modularity=0.8170)
+
+======================================================================
+FINAL PARAMETER SELECTION SUMMARY (v2)
+======================================================================
+HDBSCAN:          min_cluster_size=3, min_samples=1, epsilon=0.0, n_clusters=246, noise_rate=0.450
+Agglomerative:    n_clusters=100 (elbow-selected), silhouette=0.0961, singletons=0
+Graph Community:  k=5, n_communities=30, modularity=0.8170
+
+Cluster assignments saved to: cluster_assignments.csv

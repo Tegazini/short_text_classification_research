@@ -1,0 +1,4 @@
+algorithm,observed_macro_cohesion,random_baseline,gain
+HDBSCAN,0.8008017,0.19051251,0.6102892
+Agglomerative,0.5625695,0.18951966,0.37304986
+Graph Community,0.43941167,0.19009824,0.24931343

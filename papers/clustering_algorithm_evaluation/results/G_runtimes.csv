@@ -1,0 +1,4 @@
+algorithm,seconds
+HDBSCAN,5.18475079536438
+Agglomerative,1.2696385383605957
+Graph Community (graph build + Louvain),1.5345165729522705

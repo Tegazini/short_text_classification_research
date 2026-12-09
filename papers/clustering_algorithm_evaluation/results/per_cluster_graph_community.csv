@@ -1,0 +1,31 @@
+cluster_id,size,cohesion,representative_similarity,medoid_narrative
+0,31,0.2473185,0.34735733,Drug Overdose
+1,67,0.5375944,0.635485,Cultists Kill 
+2,125,0.24154983,0.3668736,Auto Crash/Explosion
+3,41,0.43087763,0.5276543,Flooding kills 2
+4,72,0.26798427,0.37178326,Ritual/Domestic Violence
+5,91,0.34021404,0.5045026,Gunmen Kill Policemen
+6,180,0.3187749,0.45327076,Man vs Wife
+7,124,0.40168655,0.5510985,Hunters vs Herdsmen
+8,153,0.287334,0.42737418,Two Killed
+9,73,0.50032884,0.64953965,ISWAP vs Boko Haram
+10,34,0.44355607,0.5382511,Assailant Kills Two
+11,42,0.4165743,0.5798807,Gunmen vs Pastor
+12,38,0.47380888,0.58359295,Boy Drown
+13,85,0.2755658,0.3953279,Motorcycle Rider vs Man
+14,94,0.49047655,0.6350204,Gunmen vs Police
+15,63,0.5521861,0.68577456,Vigilante vs Gunmen
+16,91,0.47754982,0.634235,Kidnappers vs Police
+17,46,0.6117918,0.73857915,Kidnappers Kill Victim
+18,28,0.5717399,0.70601743,Terrorists vs Soldiers
+19,48,0.4741621,0.6351699,Youths vs Teenager
+20,45,0.35575342,0.48006165,Gunmen vs Student
+21,21,0.60362566,0.6899579,Soldiers vs IPOB/ESN
+22,86,0.43904787,0.5907429,Assailants vs Woman
+23,54,0.5015336,0.6266202,Hoodlums vs Police
+24,27,0.6466174,0.7259595,Fulani Herdsmen Attack
+25,86,0.4254794,0.58268577,Security Operatives vs Guard
+26,27,0.52946544,0.63205636,NAF vs Boko Terrorists
+27,89,0.39980307,0.5659246,Police vs Soldier
+28,52,0.47661287,0.6276298,Mob vs Thief
+29,62,0.4433369,0.59461105,Robbers vs Police

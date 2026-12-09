@@ -1,0 +1,59 @@
+
+======================================================================
+HDBSCAN
+======================================================================
+n_clusters (excl. noise):      246
+coverage (1 - noise_rate):     0.550
+noise_rate:                    0.450
+cluster size — min/median/max: 3/4.0/22
+singleton_rate:                0.000
+macro cohesion (unweighted):   0.8008
+micro cohesion (size-weighted):0.7909
+macro representative sim:      0.8418
+silhouette (clustered pts only, cosine): 0.4145
+
+======================================================================
+Agglomerative
+======================================================================
+n_clusters (excl. noise):      100
+coverage (1 - noise_rate):     1.000
+noise_rate:                    0.000
+cluster size — min/median/max: 5/18.0/109
+singleton_rate:                0.000
+macro cohesion (unweighted):   0.5626
+micro cohesion (size-weighted):0.5543
+macro representative sim:      0.6495
+silhouette (clustered pts only, cosine): 0.1559
+
+======================================================================
+Graph Community
+======================================================================
+n_clusters (excl. noise):      30
+coverage (1 - noise_rate):     1.000
+noise_rate:                    0.000
+cluster size — min/median/max: 21/62.5/180
+singleton_rate:                0.000
+macro cohesion (unweighted):   0.4394
+micro cohesion (size-weighted):0.4070
+macro representative sim:      0.5694
+silhouette (clustered pts only, cosine): 0.0959
+
+======================================================================
+SIDE-BY-SIDE SUMMARY
+======================================================================
+      algorithm  n_clusters  coverage  noise_rate  min_cluster_size  median_cluster_size  max_cluster_size  singleton_rate  macro_cohesion  micro_cohesion  macro_representative_similarity  silhouette_clustered_points_only
+        HDBSCAN         246  0.550361    0.449639                 3                  4.0                22             0.0        0.800802        0.790855                         0.841827                          0.414546
+  Agglomerative         100  1.000000    0.000000                 5                 18.0               109             0.0        0.562569        0.554331                         0.649502                          0.155871
+Graph Community          30  1.000000    0.000000                21                 62.5               180             0.0        0.439412        0.406971                         0.569435                          0.095941
+
+REMINDER: silhouette is computed on different point subsets per algorithm (see coverage column). Do not compare silhouette values without coverage as context — a high silhouette on a low-coverage subset is not directly comparable to a high silhouette on a full-coverage clustering.
+
+======================================================================
+SIDE-BY-SIDE SUMMARY
+======================================================================
+      algorithm  n_clusters  coverage  noise_rate  min_cluster_size  median_cluster_size  max_cluster_size  singleton_rate  macro_cohesion  micro_cohesion  macro_representative_similarity  silhouette_clustered_points_only
+        HDBSCAN         246  0.550361    0.449639                 3                  4.0                22             0.0        0.800802        0.790855                         0.841827                          0.414546
+  Agglomerative         100  1.000000    0.000000                 5                 18.0               109             0.0        0.562569        0.554331                         0.649502                          0.155871
+Graph Community          30  1.000000    0.000000                21                 62.5               180             0.0        0.439412        0.406971                         0.569435                          0.095941
+
+REMINDER: silhouette is computed on different point subsets per algorithm (see coverage column). Do not compare silhouette values without coverage as context — a high silhouette on a low-coverage subset is not directly comparable to a high silhouette on a full-coverage clustering.

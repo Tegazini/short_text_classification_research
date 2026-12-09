@@ -1,0 +1,4 @@
+algorithm,clusters,high_purity_clusters,high_purity_clusters_pct,narratives,narratives_pct_of_corpus,size10_clusters,size10_narratives,size10_pct_of_corpus,bnmc12_dominated_clusters,bnmc12_dominated_narratives,bnmc12_dominated_pct_of_high_purity
+HDBSCAN,246,191,77.64227642276423,843,40.626506024096386,6,69,3.3253012048192767,57,238,28.23250296559905
+Agglomerative,100,48,48.0,1095,52.77108433734939,40,1037,49.975903614457835,12,355,32.42009132420091
+Graph Community,30,11,36.666666666666664,729,35.132530120481924,11,729,35.132530120481924,3,185,25.377229080932786

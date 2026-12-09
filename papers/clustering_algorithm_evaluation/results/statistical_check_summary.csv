@@ -1,0 +1,11 @@
+algorithm,spearman_rho,p_value,n_clusters,test,comparison,U_statistic,significant_bonferroni,term,coefficient,ci_lower,ci_upper
+HDBSCAN,-0.16703029429648591,0.008667688497861573,246.0,size_cohesion_correlation,,,,,,,
+Agglomerative,-0.1431619745131162,0.15533085587479195,100.0,size_cohesion_correlation,,,,,,,
+Graph Community,-0.4940469842417744,0.005523128162977661,30.0,size_cohesion_correlation,,,,,,,
+,,4.0619505091067144e-35,,pairwise_mannwhitney,HDBSCAN vs Agglomerative,22729.0,True,,,,
+,,1.757571836768086e-18,,pairwise_mannwhitney,HDBSCAN vs Graph Community,7311.0,True,,,,
+,,1.0225792962174751e-05,,pairwise_mannwhitney,Agglomerative vs Graph Community,2299.0,True,,,,
+,,6.653842034605682e-28,,ols_regression,,,,Intercept,0.6529852470455757,0.5451174933495054,0.760853000741646
+,,0.034887471577532324,,ols_regression,,,,C(algorithm)[T.Agglomerative],0.058927746776303566,0.004203891210627621,0.11365160234197952
+,,3.279964028211824e-08,,ols_regression,,,,C(algorithm)[T.HDBSCAN],0.22281658271391472,0.14520236542500753,0.3004308000028219
+,,3.438087740717539e-05,,ols_regression,,,,log_size,-0.052183018430849215,-0.07665245743764755,-0.02771357942405088

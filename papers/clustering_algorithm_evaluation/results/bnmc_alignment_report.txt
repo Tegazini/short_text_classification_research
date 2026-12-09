@@ -1,0 +1,64 @@
+Loaded 2075 narratives with cluster assignments.
+Loaded 2075 coded narratives from workbook.
+Merged rows: 2075
+
+======================================================================
+HDBSCAN
+======================================================================
+n_clusters evaluated:        246
+macro purity (unweighted):   0.9095
+micro purity (size-weighted):0.8949
+macro Shannon entropy:       0.1854
+mean BNMC diversity:         1.346
+max diversity cluster:       cluster_id=115, size=7, diversity=4 distinct BNMC categories (candidate for case-study discussion)
+
+BNMC distribution within NOISE-labeled narratives (top 3, n=933, 45.0% of corpus):
+  BNMC-12: 33.2%
+  BNMC-08: 23.7%
+  BNMC-07: 8.5%
+(Compare to the corpus-wide BNMC-12 'Other/Undetermined' share to assess whether noise-labeled narratives are disproportionately ambiguous.)
+
+======================================================================
+Agglomerative
+======================================================================
+n_clusters evaluated:        100
+macro purity (unweighted):   0.7444
+micro purity (size-weighted):0.7561
+macro Shannon entropy:       0.6317
+mean BNMC diversity:         2.990
+max diversity cluster:       cluster_id=6, size=53, diversity=9 distinct BNMC categories (candidate for case-study discussion)
+
+======================================================================
+Graph Community
+======================================================================
+n_clusters evaluated:        30
+macro purity (unweighted):   0.6604
+micro purity (size-weighted):0.6622
+macro Shannon entropy:       0.9119
+mean BNMC diversity:         5.100
+max diversity cluster:       cluster_id=15, size=63, diversity=10 distinct BNMC categories (candidate for case-study discussion)
+
+======================================================================
+CORPUS-WIDE BNMC DISTRIBUTION (reference)
+======================================================================
+BNMC_code
+BNMC-12    0.308434
+BNMC-08    0.214940
+BNMC-07    0.083855
+BNMC-02    0.082410
+BNMC-09    0.071325
+BNMC-01    0.055904
+BNMC-06    0.047711
+BNMC-03    0.043855
+BNMC-05    0.040000
+BNMC-11    0.023133
+BNMC-10    0.016867
+BNMC-04    0.011566
+
+======================================================================
+SIDE-BY-SIDE SUMMARY
+======================================================================
+      algorithm  n_clusters_evaluated  macro_purity  micro_purity  macro_entropy  mean_bnmc_diversity  max_bnmc_diversity  noise_rate
+        HDBSCAN                   246      0.909490      0.894921       0.185407             1.345528                   4    0.449639
+  Agglomerative                   100      0.744367      0.756145       0.631726             2.990000                   9    0.000000
+Graph Community                    30      0.660440      0.662169       0.911937             5.100000                  10    0.000000

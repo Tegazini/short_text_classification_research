@@ -1,0 +1,247 @@
+cluster_id,size,cohesion,representative_similarity,medoid_narrative
+0,3,0.53821534,0.56633985,Chief vs Herbalist
+1,5,0.4133904,0.5166645,Quack Nurse
+2,4,0.8703907,0.87618756,Organ Harvesting Victim
+3,3,0.5825529,0.69532293,Decomposed Corps
+4,4,0.6712861,0.73028207,Gun Charm
+5,3,0.59779155,0.6688105,Witchcraft
+6,5,0.6321727,0.7032609,Food Poison
+7,3,0.5904407,0.6321919,Revenue Collector vs Truck Driver
+8,4,0.61468476,0.6636899,Footballer Slumped
+9,3,0.70708084,0.7734163,Stray Bullets
+10,7,0.5715026,0.6319327,Drug Addict
+11,4,0.71374625,0.7657223,Gunmen vs Ebubeagu Commander
+12,4,0.7794128,0.8535006,Land Dispute
+13,3,0.689394,0.76449466,Man vs Debtor
+14,3,0.63130206,0.6767067,Hawkers Clash
+15,3,0.7416945,0.76189375,Peacemakers
+16,4,0.66654545,0.7131319,Land Grabbers vs Man
+17,6,0.5870451,0.69283205,Stampede
+18,3,0.7200374,0.7825147,Mysterious Death
+19,4,0.7110196,0.72329396,Chieftaincy Candidate
+20,4,0.7024483,0.7577853,Pregnancy Complications
+21,3,0.7085211,0.74616635,Labourer Kills Employer
+22,3,0.70067805,0.7289132,Masquerade Clash
+23,4,0.75368255,0.80766124,Inferno
+24,3,0.65963066,0.6689724,Pipeline Worker
+25,3,0.6334383,0.71548295,Community Leader
+26,4,0.85836643,0.8990712,Boat Capsizes
+27,3,0.71730024,0.7342539,Policeman vs Okada Riders
+28,4,0.66456634,0.71858263,Mining Site Collapse
+29,3,0.7705038,0.81215626,Miners Killed
+30,3,0.8917218,0.91691273,Boy Drowns
+31,4,0.7887855,0.85058886,Siblings Drown
+32,4,0.88658166,0.91286963,Students Drowns
+33,3,0.88030624,0.9076585,Teenagers Drown
+34,4,0.73196006,0.7765649,Lakurawa Kills 15
+35,5,0.7725154,0.80312616,Man vs Scavenger
+36,3,0.64408046,0.73314804,Driver Dies
+37,7,0.597964,0.6498677,Lightning
+38,3,0.6166367,0.71916306,Tea Vendor vs Man
+39,5,0.78607386,0.7955203,Fire Incidents
+40,7,0.76764905,0.8161196,Generator Fume Kill 2
+41,3,0.76345795,0.7962711,Car Accident
+42,4,0.79367375,0.8185711,Flood Disaster
+43,8,0.6854539,0.79476255,Building Collapse
+44,3,0.8074519,0.8312693,Shop Demolition
+45,5,0.64032423,0.7235068,Boat Mishap
+46,14,0.5933223,0.71262544,Tanker Explosion
+47,4,0.8621087,0.88851017,Negligence
+48,3,0.9786024,0.9839518,Auto Crash/Explosion
+49,5,0.92969847,0.9576608,Auto Crash
+50,9,0.607795,0.695002,Student
+51,4,0.7431407,0.7990157,Assailants vs Traditional Ruler
+52,4,0.68658036,0.7412942,Assailants vs Politician Aide
+53,4,0.6971381,0.74570256,Truck Driver
+54,5,0.67395675,0.7243474,Security Operatives vs Shi'ite
+55,7,0.7948733,0.8468585,Police vs IPOB/ESN
+56,6,0.84499574,0.8930739,Soldiers vs IPOB
+57,4,0.60849386,0.6773675,Electrician Electrocuted
+58,3,0.7671682,0.7931819,Lakurawa vs Police Officers
+59,3,0.7401126,0.7652848,Man Dies in Hotel
+60,4,0.73077494,0.7622985,Rape Victim
+61,11,0.8012983,0.8345545,Flooding kills 2
+62,3,0.7846257,0.8129543,Rainstorm Kill 1
+63,4,0.7849805,0.8026018,Windstorm Kills 1
+64,3,0.5990825,0.6994072,Sea Pirates vs Fishermen
+65,3,0.7572282,0.7913174,Electricity Vandal
+66,6,0.6285508,0.72004044,Tenant vs Landlord
+67,5,0.6098023,0.70719737,Hotel Guest
+68,3,0.72183824,0.76693046,Political Crisis
+69,4,0.7392035,0.7897833,Political Violence
+70,5,0.73121315,0.79901296,Teacher vs Student
+71,4,0.8340233,0.87426215,NAF vs Bandit
+72,3,0.7143764,0.7595,Villagers vs Bandits
+73,3,0.88072306,0.9054573,Man vs NDLEA Officer
+74,3,0.79640645,0.8405088,Girl vs Friend
+75,3,0.78810906,0.821972,Pastor vs Woman
+76,5,0.9229344,0.9479816,Gunmen vs Pastor
+77,5,0.7901842,0.8404517,Pastor Killed
+78,4,0.8063116,0.8480887,NAF Air Strikes
+79,5,0.85867757,0.88625455,Decompose Body
+80,3,0.81719905,0.8466773,Police Officer vs Student
+81,3,0.95836544,0.9680023,Man vs Friend
+82,3,0.8183367,0.8515252,Female Corpse
+83,7,0.78152376,0.8453057,Cultists vs Student
+84,7,0.67913944,0.78519505,Smugglers vs Customs Officer
+85,3,0.89142853,0.9197372,Gunmen vs Traditional Ruler
+86,4,0.8289917,0.8687083,Gunmen vs Monarch
+87,3,0.72216225,0.7436221,Gunmen vs PoS Operator
+88,3,0.92839676,0.94471157,Students vs Colleague
+89,7,0.74099576,0.79203135,Assailants vs Student
+90,4,0.74221116,0.7842428,Assailants vs Herders
+91,3,0.9501891,0.959159,Ritual/Domestic Violence
+92,3,0.84546286,0.8840972,Domestic Violence
+93,4,0.7746931,0.8322439,Thugs vs Man
+94,3,0.86625355,0.8839896,Gang Battle
+95,5,0.79065835,0.83322084,Father Kill Son
+96,3,0.80725354,0.8586098,Kidnappers vs Farmer
+97,3,0.8953454,0.9179039,ISWAP Kill 1
+98,4,0.68352747,0.7531252,Girl Dies Inside Well
+99,3,0.91139716,0.93354785,Man kills Woman
+100,3,0.87081116,0.90034616,Woman Murdered
+101,4,0.7828448,0.80785465,Lady Found Dead
+102,3,0.6881369,0.7518318,Farmer
+103,3,0.7657547,0.79695725,Assassins Kill Man
+104,8,0.5999919,0.693088,Man vs Sex Worker
+105,4,0.8370733,0.88237476,Hoodlums vs Motorcyclist
+106,3,0.8919638,0.9204416,Hoodlums vs Vigilante
+107,6,0.8260308,0.851375,Hoodlums Kill 1
+108,4,0.909959,0.940774,Hoodlums vs Man
+109,6,0.92531085,0.9472251,Police vs Hoodlums
+110,3,0.81527096,0.8642638,Soldiers vs Driver
+111,6,0.8618958,0.9122807,Ritual Killing 
+112,3,0.8321428,0.87304133,Mob vs Cultist
+113,4,0.7577117,0.82264566,Hunter vs Man
+114,5,0.73250204,0.79446256,Farmer Killed
+115,7,0.7176607,0.7967172,Gunmen vs NSCDC Officer
+116,3,0.8964471,0.92980444,Police vs Colleague
+117,6,0.7986781,0.8386172,Communal Clash
+118,3,0.90267706,0.91415,Cultists
+119,3,0.9529891,0.96209395,Cultists vs Man
+120,3,0.9511893,0.95932215,Cultist Attack
+121,6,0.6092781,0.7096946,Gunmen vs APC Chieftain
+122,6,0.7900206,0.8364457,Cult Clash/Political Violence
+123,8,0.861063,0.8930829,Cultist Killing
+124,3,0.91722256,0.9330925,Cultists Kill 1
+125,7,0.8094554,0.86522675,Mob vs Men
+126,4,0.88056654,0.90914124,Troops vs ISWAP
+127,3,0.7497301,0.7955289,Police vs Boy
+128,3,0.75592995,0.8037319,Teenager vs Friend
+129,4,0.7195398,0.7882326,Commercial Rider vs Man
+130,6,0.75324386,0.8194998,Boy Killed
+131,3,0.74892426,0.8156959,Boy vs Girlfriend
+132,3,0.9173679,0.93802595,Woman vs Co-Wife
+133,6,0.7336576,0.7928386,Man vs Grandfather
+134,4,0.84720606,0.8846094,Man Kills Friend
+135,5,0.76142323,0.8162786,Man Stabs Another
+136,5,0.776582,0.81277996,Woman vs Step-son
+137,5,0.82653964,0.84337485,Woman vs Neighbour
+138,8,0.7855249,0.8333486,Man vs Wife's Lover
+139,3,0.88492316,0.9052123,Man vs Lady
+140,3,0.792824,0.833923,Woman vs Child
+141,15,0.71392024,0.78191555,Son vs Father
+142,3,0.90272975,0.9270472,Man vs Mother-in-law
+143,4,0.88391334,0.9102378,Brothers vs Man
+144,3,0.81122583,0.8439144,Brothers vs Siblings
+145,5,0.7719519,0.82067245,Assailants vs Driver
+146,3,0.7669056,0.82735014,Boko Haram Kills 2
+147,3,0.72708535,0.78314894,Students Kill Colleague
+148,5,0.85154027,0.89525884,Assailants vs Motorcyclist
+149,3,0.74865294,0.814382,Gunmen vs Market Leader
+150,3,0.9366779,0.95370924,Herdsmen vs Vigilante
+151,13,0.6487147,0.7328327,Gunmen Kill Student
+152,3,0.7821366,0.7995496,Boko Haram vs Pastor
+153,3,0.8153785,0.8175913,Boko Haram/ISWAP IED Explosion
+154,5,0.79909337,0.8437536,Boko Haram vs Farmers
+155,3,0.9215329,0.9411498,NAF vs Terrorists
+156,5,0.7262212,0.7944153,Baby Corpse
+157,7,0.744913,0.77398443,Boko Haram Attack
+158,8,0.8338088,0.8810286,Assailants Kill 2
+159,3,0.81806874,0.8369199,Cattler Rustlers vs Herder
+160,6,0.8657278,0.8957696,NAF vs Boko Haram
+161,4,0.70107585,0.7572052,Robber Kills Motorcyclist
+162,4,0.77762896,0.8392469,Herders Kill 10
+163,6,0.8544371,0.8945646,Boko Haram/ISWAP vs Police
+164,3,0.9611675,0.9693215,Troops vs Boko Haram/ISWAP Terrorists
+165,6,0.94997585,0.9604637,Soldiers vs Boko Haram
+166,3,0.8452899,0.88383186,Assailants vs Businessman
+167,11,0.8249969,0.8712816,Security Operatives Kill 1
+168,21,0.7189537,0.789662,Fulani Herdsmen Attack
+169,3,0.7843078,0.82653546,Assailant vs Tricycle Rider
+170,4,0.87779707,0.9165783,Man vs Security Guard
+171,3,0.78513217,0.8344359,Security Operatives vs Man
+172,8,0.8607171,0.91407,Herders vs Farmer
+173,22,0.7067382,0.75451106,Herdsmen Kill Farmers
+174,5,0.79398715,0.837986,Herdsmen Attack
+175,7,0.91223896,0.9375303,Assailants vs Police
+176,3,0.87603694,0.90438527,Police Kill 2
+177,3,0.8307807,0.88098305,Man Killed
+178,8,0.7997821,0.8604765,2 Killed
+179,3,0.8921104,0.9055176,Two Found Dead
+180,3,0.81850404,0.86795974,Corpse Found
+181,4,0.9180834,0.92320997,Robbers vs Motorcyclist
+182,5,0.8116232,0.8548564,Protesters vs Security Operatives
+183,3,0.8299933,0.8675933,Suspected Robber
+184,3,0.8479361,0.8826323,Assailants vs Couple
+185,4,0.79081815,0.80717516,Gunmen vs Passengers
+186,3,0.84749633,0.88962764,Assailants vs Security Guard
+187,3,0.97048616,0.9788082,Police vs Terrorists
+188,3,0.9162817,0.9341847,Assailants vs Girl
+189,3,0.86895186,0.8884983,Soldiers Kill Kidnapper
+190,3,0.938874,0.9598211,Assailants vs Man
+191,4,0.9710333,0.98273236,Assailants vs Woman
+192,4,0.7852625,0.8462291,Gunmen vs Youth Leader
+193,3,0.8902693,0.92080224,Youths vs Police
+194,13,0.6564647,0.7371637,Youths vs Teenager
+195,10,0.8763845,0.91910106,Police vs Cultist
+196,4,0.74922484,0.79182833,Kidnappers vs Teenager
+197,3,0.7376783,0.80931956,Gunmen Kill Driver
+198,4,0.8678424,0.8997132,Security Operatives vs Bandit
+199,3,0.9272499,0.9413426,Policeman Kills Colleague
+200,6,0.73816323,0.79165,Gunmen Kill 6
+201,9,0.83854127,0.86853623,Gunmen Kill 1
+202,3,0.9819576,0.9864681,Gunmen Attack
+203,3,0.79645914,0.8118913,Soldier Kill Police
+204,3,0.9053114,0.9339814,Soldiers Kill Bandit
+205,3,0.9406429,0.956293,Soldiers vs Bandits
+206,3,0.9509911,0.9652046,Troops vs Bandit
+207,4,0.7999038,0.84779245,Gunmen vs Community
+208,5,0.82052565,0.8532469,Gunmen vs Villagers
+209,4,0.84802514,0.89686537,Motorcycle Thief
+210,3,0.8092653,0.8321445,Kidnappers vs Passenger
+211,3,0.8993244,0.91754484,Vigilantes vs Bandits
+212,3,0.86275357,0.89312416,Police vs Woman
+213,5,0.89109707,0.916759,Mob vs Armed Robbers
+214,8,0.85396,0.90168273,Soldiers vs Terrorists
+215,3,0.89114475,0.9144149,Mob vs Thief
+216,4,0.9230246,0.9433663,Mob vs Motorcycle Thief
+217,4,0.846636,0.9003827,Security Operatives vs Armed Robber
+218,4,0.81319827,0.84053296,Gunmen vs Businesswoman
+219,3,0.81437707,0.85858333,Robbers Kill 2
+220,5,0.8467166,0.87757534,Youth vs Vigilante
+221,4,0.8032877,0.8128281,Robbers vs Woman
+222,5,0.88540953,0.9208338,Soldiers vs Police
+223,5,0.9635194,0.9754212,Police vs Motorcyclist
+224,3,0.8770695,0.90250134,Kidnappers vs Hunter
+225,4,0.96139973,0.97172624,Kidnappers vs Security Operatives
+226,4,0.94912416,0.964876,Police vs Robbers
+227,3,0.8969529,0.9271264,Police vs Armed Robber
+228,3,0.8447923,0.8821033,Gunmen vs Couple
+229,8,0.79827106,0.85773075,Gunmen Kill Policeman
+230,6,0.8463726,0.89030457,Kidnappers vs Student
+231,5,0.8595316,0.9082982,Police vs Driver
+232,3,0.8833383,0.91679204,Kidnappers vs Man
+233,5,0.9333541,0.9559165,Gunmen vs Soldiers
+234,11,0.937219,0.96020395,Police vs Kidnappers
+235,3,0.8883865,0.9105135,Police vs Bandits
+236,11,0.84040076,0.8727442,Kidnappers Kill 1
+237,7,0.8768092,0.90728587,Police vs Man
+238,8,0.87216634,0.9040714,Gunmen vs Security Operatives
+239,4,0.92755085,0.9475658,Vigilantes vs Kidnappers
+240,4,0.9507993,0.9625227,Vigilante vs Kidnapper
+241,4,0.9037392,0.9337678,Kidnap Victim
+242,3,0.87680244,0.89747524,Suspected Kidnapper
+243,3,0.9086769,0.93075895,Vigilante Kills Man
+244,10,0.9309705,0.94551796,Gunmen vs Police
+245,6,0.9320438,0.949952,Gunmen vs Vigilante

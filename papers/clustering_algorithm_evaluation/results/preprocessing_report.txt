@@ -1,0 +1,50 @@
+Raw records loaded: 7500
+Columns: ['identifier', 'title', 'cause_of_death', 'state', 'start_date', 'end_date', 'month', 'year', 'number_of_deaths']
+
+Duplicate identifiers found: 15
+Duplicate identifier rows (kept first occurrence, dropped rest):
+     identifier                                   title                 cause_of_death
+7000  IBD024835                       Windstorm, Jigawa                      Windstorm
+6989  IBD024835                       Windstorm, Jigawa                      Windstorm
+6502  IBD025370                       Flooding, Anambra                       Flooding
+6499  IBD025370                       Flooding, Anambra                       Flooding
+6003  IBD025900                      Auto Crash, Bauchi                     Auto Crash
+5999  IBD025900                      Auto Crash, Bauchi                     Auto Crash
+6000  IBD025911                  NAF vs Bandits, Kaduna                 NAF vs Bandits
+5997  IBD025911                  NAF vs Bandits, Kaduna                 NAF vs Bandits
+5503  IBD026414              Police vs Protesters, Abia           Police vs Protesters
+5499  IBD026414              Police vs Protesters, Abia           Police vs Protesters
+5000  IBD026886                Gunmen vs Policemen, Imo            Gunmen vs Policemen
+4999  IBD026886                Gunmen vs Policemen, Imo            Gunmen vs Policemen
+4499  IBD027408                     Flood Incident, Edo                 Flood Incident
+4500  IBD027408                     Flood Incident, Edo                 Flood Incident
+4502  IBD027421                  Gunmen Attack, Plateau                  Gunmen Attack
+4498  IBD027421                  Gunmen Attack, Plateau                  Gunmen Attack
+4503  IBD027423            Thugs vs Naval Officer, Ondo         Thugs vs Naval Officer
+4495  IBD027423            Thugs vs Naval Officer, Ondo         Thugs vs Naval Officer
+4497  IBD027428            Boko Haram vs Farmers, Borno          Boko Haram vs Farmers
+4505  IBD027428            Boko Haram vs Farmers, Borno          Boko Haram vs Farmers
+4000  IBD027970                        Auto Crash, Kogi                     Auto Crash
+3995  IBD027970                        Auto Crash, Kogi                     Auto Crash
+3501  IBD028437             Master vs Apprentice, Delta           Master vs Apprentice
+3498  IBD028437             Master vs Apprentice, Delta           Master vs Apprentice
+3500  IBD028453               Bandits vs Pastor, Kaduna                       Banditry
+3499  IBD028453               Bandits vs Pastor, Kaduna                       Banditry
+1500  IBD030523  Terrorists vs Governor's Aide, Katsina  Terrorists vs Governor's Aide
+1496  IBD030523  Terrorists vs Governor's Aide, Katsina  Terrorists vs Governor's Aide
+1000  IBD031073                        Auto Crash, Ogun                     Auto Crash
+999   IBD031073                        Auto Crash, Ogun                     Auto Crash
+
+Records after identifier-level dedup: 7485
+
+Unique cause_of_death values (exact match) before narrative dedup: 2075
+Records after cause_of_death dedup: 2075
+Records dropped in this step: 5410
+
+Null `state` rows retained in cleaned set: 5
+Null `month` rows retained in cleaned set: 0
+
+Narrative length (words) — min: 1, max: 6, mean: 3.00, median: 3.0
+
+Cleaned dataset saved to: cleaned_narratives.csv
+FINAL unique narrative count: 2075
