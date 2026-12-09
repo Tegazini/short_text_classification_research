@@ -43,7 +43,7 @@ results/                      tuning logs, summary tables and per-cluster files
 Developed in **Jupyter Notebook** using Python. Install dependencies with `pip install -r requirements.txt`. The main packages are `pandas`, `numpy`, `scipy`, `scikit-learn`, `sentence-transformers`, `hdbscan`, `networkx`, `python-louvain`, `statsmodels`, `openpyxl`, and `matplotlib`.
 
 
-`02_generate_embeddings.py` downloads `all-MiniLM-L6-v2` from Hugging Face, so it needs internet access once. All other steps run offline. On the authors' machine every clustering configuration runs in seconds (single runs: HDBSCAN 5.2 s, agglomerative 1.3 s, graph construction plus Louvain 1.5 s). Seeds are fixed at 42; Louvain partitions still vary across seeds (see section 6).
+`02_generate_embeddings.ipynb` downloads `all-MiniLM-L6-v2` from Hugging Face, so it needs internet access once. All other steps run offline. On the authors' machine every clustering configuration runs in seconds (single runs: HDBSCAN 5.2 s, agglomerative 1.3 s, graph construction plus Louvain 1.5 s). Seeds are fixed at 42; Louvain partitions still vary across seeds (see section 6).
 
 ## 4. How to reproduce
 
