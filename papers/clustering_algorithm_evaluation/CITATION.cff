@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use the resources in this repository, please cite it as follows."
+
+title: "Comparative evaluation of density-based, hierarchical, and graph-based clustering for semantic grouping of short mortality narratives"
+type: software
+
+authors:
+  - family-names: "Jarikre"
+    given-names: "Oghenetega Sidney"
+    orcid: "https://orcid.org/0009-0007-3090-9054"
+
+  - family-names: "Fagbuagun"
+    given-names: "Abayomi Ojo"
+
+  - family-names: "Obamiyi"
+    given-names: "Stephen Eyitayo"
+
+  - family-names: "Wahab"
+    given-names: "Babatunde Munirudeen"
+
+  - family-names: "Azeez"
+    given-names: "Muhydeen Iyiola"
+
+  - family-names: "Jarikre"
+    given-names: "Theophilus Aghogho"
+
+version: 0.1.0
+date-released: 2026-12-09
+url: "https://github.com/Tegazini/short_text_classification_research/tree/main/papers/clustering_algorithm_evaluation"
+license: MIT
